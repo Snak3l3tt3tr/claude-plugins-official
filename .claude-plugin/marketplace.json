@@ -245,7 +245,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/apolloio/apollo-mcp-plugin.git",
-        "sha": "bd0513c961f02105492fcff0d7d29c9cccf1ed23"
+        "sha": "f18fb6eb871391395a9ffc8841344810f793bda7"
       },
       "homepage": "https://www.apollo.io/"
     },
