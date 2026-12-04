@@ -938,7 +938,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ClickHouse/clickhouse-claude-code-plugin.git",
-        "sha": "652664c8924c5a9454d9a7a5f6191944b4adfb11"
+        "sha": "7521f51b4c1406f7e0bd774403ee7b1985a7dbe6"
       },
       "homepage": "https://github.com/ClickHouse/clickhouse-claude-code-plugin"
     },
