@@ -480,7 +480,7 @@
         "url": "https://github.com/awslabs/agent-plugins.git",
         "path": "plugins/aws-transform",
         "ref": "main",
-        "sha": "097fe8ad56d8a1d5e2c81d7880adf145553cf244"
+        "sha": "4bbf7c24588b18c02b26beb076d9ea0b670b7b7e"
       },
       "homepage": "https://github.com/awslabs/agent-plugins"
     },
