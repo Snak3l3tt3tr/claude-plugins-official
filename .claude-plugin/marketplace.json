@@ -358,7 +358,7 @@
         "url": "https://github.com/auth0/agent-skills.git",
         "path": "plugins/auth0",
         "ref": "main",
-        "sha": "7b3821d533430eef35fd7406a87b7b8d02302bdf"
+        "sha": "7f8328c7693c90a322774bac74f4b687f7fb2c52"
       },
       "homepage": "https://auth0.com"
     },
