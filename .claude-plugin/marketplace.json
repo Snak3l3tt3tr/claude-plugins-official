@@ -1374,7 +1374,7 @@
         "url": "https://github.com/awslabs/agent-plugins.git",
         "path": "plugins/deploy-on-aws",
         "ref": "main",
-        "sha": "fbefb3764e67558fe10ac834dd85db49734aa9b6"
+        "sha": "4bbf7c24588b18c02b26beb076d9ea0b670b7b7e"
       },
       "homepage": "https://github.com/awslabs/agent-plugins"
     },
